@@ -1,0 +1,449 @@
+<title>Mrutyunjaya Mishra · AI ads and product images</title>
+<meta name="description" content="Ads, product images and videos I make with AI tools, and the websites they point to.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@28,600;28,700&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+/* Ads-first portfolio. Same family as the AI-creative resume: ink and gold,
+   a honeycomb behind the dark bands, Bodoni Moda (roman only) for display and
+   Schibsted Grotesk for text. Square frames and hairlines, no rounded chips. */
+:root {
+  --ink: #0F0D0A;
+  --ink-2: #1A1712;
+  --paper: #FFFFFF;
+  --cream: #F7F1E3;
+  --text: #16130E;
+  --muted: #5E584C;
+  --faint: #978E7C;
+  --rule: #E4DCCB;
+  --gold: #E9B949;
+  --gold-deep: #8C6212;
+  --on-ink: #F4EEE2;
+  --on-ink-muted: #A79F8E;
+  --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --body: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --hex: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+  --comb: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16z M28 64v33' fill='none' stroke='%23E9B949' stroke-width='1'/%3E%3C/svg%3E");
+  --gutter: clamp(16px, 4vw, 40px);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--text); font: 400 17px/1.55 var(--body); font-optical-sizing: none; -webkit-font-smoothing: antialiased; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, figure, ol, ul { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 var(--gutter); }
+.sc { font: 600 12px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; }
+.hexdot { display: inline-block; width: 9px; height: 10.4px; clip-path: var(--hex); background: var(--gold); flex: none; }
+.frame { border: 1px solid var(--rule); background: var(--cream); overflow: hidden; }
+.frame img, .frame video { width: 100%; height: 100%; object-fit: cover; }
+figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+figcaption b { color: var(--text); font-weight: 600; }
+
+/* ── Top bar ── */
+.top { position: absolute; inset: 0 0 auto; z-index: 2; }
+.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; color: var(--on-ink); }
+.top .name { font: 700 19px/1 var(--display); text-decoration: none; }
+.top nav { display: flex; gap: 22px; }
+.top nav a { font-size: 14px; color: var(--on-ink-muted); text-decoration: none; }
+.top nav a:hover { color: var(--gold); }
+
+/* ── Hero ── */
+.hero { position: relative; background: var(--ink); color: var(--on-ink); padding: 120px 0 72px; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: var(--comb); background-size: 42px 72.75px; opacity: .12;
+  -webkit-mask-image: linear-gradient(100deg, transparent 10%, #000 70%); mask-image: linear-gradient(100deg, transparent 10%, #000 70%); }
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.kicker { display: flex; align-items: center; gap: 10px; color: var(--gold); }
+h1 { margin-top: 22px; font: 600 clamp(42px, 6.4vw, 78px)/1.02 var(--display); letter-spacing: -.01em; }
+h1 span { color: var(--gold); }
+.pitch { margin-top: 26px; max-width: 34em; font-size: 19px; line-height: 1.55; color: var(--on-ink); }
+.pitch b { font-weight: 600; color: #fff; }
+.actions { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 22px; font: 600 15px/1 var(--body); text-decoration: none; border: 1px solid var(--gold); }
+.btn.solid { background: var(--gold); color: var(--ink); }
+.btn.line { color: var(--gold); }
+.btn:hover { filter: brightness(1.08); }
+.tools { margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(233,185,73,.25); display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; color: var(--on-ink-muted); }
+.tools .sc { color: var(--gold); width: 100%; margin-bottom: 4px; }
+
+.me { position: relative; justify-self: end; width: 100%; max-width: 420px; }
+.me .photo { aspect-ratio: 1; border: 1px solid var(--gold); box-shadow: 14px 14px 0 rgba(233,185,73,.22); overflow: hidden; background: var(--gold); }
+.me .photo img { width: 100%; height: 100%; object-fit: cover; }
+.me .open { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: var(--ink); color: var(--on-ink); border-top: 1px solid var(--gold); border-right: 1px solid var(--gold); }
+.me .open .hexdot { background: #6FCF6F; }
+
+/* ── Portfolio ad ── */
+.selfad { background: var(--ink-2); color: var(--on-ink); padding: 88px 0; }
+.selfad-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: center; }
+.selfad .frame { aspect-ratio: 9 / 16; background: #000; border-color: rgba(233,185,73,.45); }
+.selfad figcaption { color: var(--on-ink-muted); }
+.selfad figcaption b { color: var(--on-ink); }
+.selfad .sc { color: var(--gold); display: flex; align-items: center; gap: 10px; }
+.selfad h2 { color: #fff; }
+.selfad .lede { color: var(--on-ink-muted); }
+.selfad .lede b { color: var(--on-ink); }
+.selfad .beats { border-top-color: rgba(233,185,73,.5); margin-top: 30px; max-width: 34em; }
+.selfad .beats li { border-bottom-color: rgba(255,255,255,.1); }
+
+/* ── Sections ── */
+section.block { padding: 96px 0; border-top: 1px solid var(--rule); }
+section.block.alt { background: var(--cream); }
+.head { display: grid; grid-template-columns: 120px 1fr; gap: 24px; margin-bottom: 48px; }
+.num { font: 600 64px/1 var(--display); color: var(--gold); font-variant-numeric: lining-nums; }
+.head .sc { color: var(--gold-deep); display: flex; align-items: center; gap: 10px; }
+h2 { margin-top: 12px; font: 600 clamp(32px, 4.2vw, 50px)/1.08 var(--display); }
+.lede { margin-top: 18px; max-width: 40em; font-size: 18px; color: var(--muted); }
+.lede b { color: var(--text); font-weight: 600; }
+
+/* Ads */
+.ad-main { display: grid; grid-template-columns: 1.6fr 1fr; gap: 40px; align-items: start; }
+.ad-main .frame { aspect-ratio: 16 / 9; background: #000; }
+.beats { border-top: 1px solid var(--text); }
+.beats li { display: grid; grid-template-columns: 92px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--rule); font-size: 16px; }
+.beats .sc { color: var(--gold-deep); padding-top: 4px; }
+.beats-title { font: 600 24px/1.2 var(--display); margin-bottom: 14px; }
+.ad-row { margin-top: 56px; display: grid; grid-template-columns: .62fr .8fr 1.25fr; gap: 32px; align-items: start; }
+.ad-row .r916 { aspect-ratio: 9 / 16; background: #000; }
+.ad-row .r45 { aspect-ratio: 4 / 5; }
+.ad-row .r169 { aspect-ratio: 16 / 9; }
+.made { margin-top: 40px; padding: 22px 24px; background: var(--ink); color: var(--on-ink); display: flex; gap: 16px; align-items: flex-start; font-size: 16px; }
+.made .hexdot { margin-top: 7px; }
+
+/* Product images */
+.shots { display: grid; grid-template-columns: 1.3fr 1fr; grid-template-rows: auto auto; gap: 24px; }
+.shots figure:first-child { grid-row: span 2; }
+.shots figure:first-child .frame { aspect-ratio: 1600 / 1348; }
+.shots .frame.wide { aspect-ratio: 3 / 2; }
+.shot-label { display: inline-flex; align-items: center; gap: 8px; }
+.split { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+.checks { counter-reset: c; border-top: 1px solid var(--text); }
+.checks li { counter-increment: c; display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.checks li::before { content: counter(c); width: 30px; height: 34.6px; clip-path: var(--hex); background: var(--ink); color: var(--gold); display: grid; place-items: center; font: 700 14px/1 var(--body); }
+.checks b { font-weight: 600; }
+.note p + p { margin-top: 14px; }
+.note { font-size: 17px; color: var(--muted); }
+.note b { color: var(--text); font-weight: 600; }
+.box-title { font: 600 24px/1.2 var(--display); margin-bottom: 14px; }
+
+/* Pipeline */
+.pipe { display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid var(--text); border-bottom: 1px solid var(--text); }
+.pipe li { padding: 22px 18px 24px; border-left: 1px solid var(--rule); }
+.pipe li:first-child { border-left: 0; padding-left: 0; }
+.pipe .hx { width: 34px; height: 39px; clip-path: var(--hex); background: var(--gold); color: var(--ink); display: grid; place-items: center; font: 700 15px/1 var(--body); }
+.pipe h3 { margin-top: 14px; font: 600 17px/1.25 var(--body); }
+.pipe p { margin-top: 6px; font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+.yt { margin-top: 48px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; text-decoration: none; }
+.yt .frame { aspect-ratio: 16 / 9; position: relative; }
+.yt .play { position: absolute; left: 50%; top: 50%; width: 72px; height: 83px; transform: translate(-50%, -50%); clip-path: var(--hex); background: var(--gold); display: grid; place-items: center; }
+.yt .play::after { content: ""; margin-left: 6px; border-left: 20px solid var(--ink); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.yt h3 { font: 600 30px/1.15 var(--display); margin-top: 10px; }
+.yt p { margin-top: 12px; color: var(--muted); }
+.yt .go { margin-top: 18px; display: inline-block; font-weight: 600; border-bottom: 1px solid var(--gold); }
+.strip { margin-top: 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.strip .frame { aspect-ratio: 16 / 9; }
+
+/* Websites */
+.sites { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; }
+.site .frame { aspect-ratio: 4 / 3; }
+.site .frame img { object-position: top; }
+.site h3 { margin-top: 18px; font: 600 24px/1.2 var(--display); }
+.site p { margin-top: 6px; font-size: 16px; color: var(--muted); }
+.site a.go { margin-top: 12px; display: inline-block; font-size: 15px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gold); }
+.seviq { aspect-ratio: 4 / 3; background: var(--ink); color: var(--on-ink); position: relative; overflow: hidden; display: grid; place-items: center; text-align: center; }
+.seviq::before { content: ""; position: absolute; inset: 0; background-image: var(--comb); background-size: 34px 59px; opacity: .14; }
+.seviq b { position: relative; display: block; font: 700 72px/1 var(--display); color: var(--gold); }
+.seviq span { position: relative; display: block; margin-top: 8px; font-size: 14px; color: var(--on-ink-muted); }
+
+/* Product */
+.product { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.phones .frame { aspect-ratio: 390 / 760; }
+.phones .frame img { object-position: top; }
+.product .go { margin-top: 22px; display: inline-block; font-weight: 600; border-bottom: 1px solid var(--gold); text-decoration: none; }
+
+/* Contact */
+.contact { position: relative; background: var(--ink); color: var(--on-ink); padding: 104px 0; overflow: hidden; }
+.contact::before { content: ""; position: absolute; inset: 0; background-image: var(--comb); background-size: 42px 72.75px; opacity: .1; }
+.contact .wrap { position: relative; }
+.contact h2 { max-width: 15em; }
+.contact .lede { color: var(--on-ink-muted); }
+.contact .mail { margin-top: 34px; display: inline-block; font: 600 clamp(22px, 3.6vw, 38px)/1.2 var(--display); color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(233,185,73,.5); overflow-wrap: anywhere; }
+.contact .links { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 10px 28px; font-size: 15px; color: var(--on-ink-muted); }
+.contact .links a { text-decoration: none; border-bottom: 1px solid rgba(233,185,73,.4); }
+footer { background: var(--ink); color: var(--faint); border-top: 1px solid rgba(233,185,73,.2); font-size: 13px; }
+footer .wrap { padding-top: 20px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between; }
+
+/* ── Narrow screens ── */
+@media (max-width: 960px) {
+  .hero-grid, .ad-main, .split, .yt, .product, .selfad-grid { grid-template-columns: 1fr; gap: 36px; }
+  .me { justify-self: start; max-width: 380px; }
+  .selfad-grid figure { max-width: 340px; }
+  .ad-row { grid-template-columns: 1fr 1fr; }
+  .ad-row figure:last-child { grid-column: span 2; }
+  .pipe { grid-template-columns: repeat(3, 1fr); }
+  .pipe li:nth-child(4) { border-left: 0; padding-left: 0; }
+  .pipe li:nth-child(n+4) { border-top: 1px solid var(--rule); }
+  .sites { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .top nav { display: none; }
+  .hero { padding: 96px 0 56px; }
+  .pitch { font-size: 17px; }
+  section.block, .selfad { padding: 64px 0; }
+  .head { grid-template-columns: 1fr; gap: 6px; margin-bottom: 32px; }
+  .num { font-size: 44px; }
+  .shots { grid-template-columns: 1fr; }
+  .shots figure:first-child { grid-row: auto; }
+  .pipe { grid-template-columns: 1fr 1fr; }
+  .pipe li { padding: 18px 14px 20px; }
+  .pipe li:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .pipe li:nth-child(4) { border-left: 1px solid var(--rule); padding-left: 14px; }
+  .pipe li:nth-child(n+3) { border-top: 1px solid var(--rule); }
+  .strip { grid-template-columns: 1fr 1fr; }
+  .sites { grid-template-columns: 1fr; }
+  .contact { padding: 72px 0; }
+}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#">Mrutyunjaya Mishra</a>
+    <nav><a href="#reel">1-min reel</a><a href="#ads">Ads</a><a href="#images">Product images</a><a href="#pipeline">Video pipeline</a><a href="#sites">Websites</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker sc"><span class="hexdot"></span>AI ads · product images · video</p>
+      <h1>I make ads and product images <span>with AI.</span></h1>
+      <p class="pitch">I'm Mrutyunjaya, 19, from India. I write, design and cut ads, make product images with AI image models, and run an agent pipeline that turns a script into a finished video. <b>I also build the websites and apps they send people to</b>, with Claude Code.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:mrutyunjayofficial@gmail.com?subject=AI%20creative%20work">Email me</a>
+        <a class="btn line" href="#ads">See the ads ↓</a>
+      </div>
+      <div class="tools">
+        <span class="sc">What I use</span>
+        <span>ChatGPT Images</span><span>Claude Code</span><span>Remotion</span><span>ElevenLabs</span><span>ffmpeg</span><span>Shopify</span>
+      </div>
+    </div>
+    <div class="me">
+      <div class="photo"><img src="media/me-yellow.jpg" alt="Mrutyunjaya Mishra" width="1000" height="1000"></div>
+      <span class="open sc"><span class="hexdot"></span>Open to remote roles</span>
+    </div>
+  </div>
+</section>
+
+<section class="selfad" id="reel">
+  <div class="wrap selfad-grid">
+    <figure>
+      <div class="frame"><video src="media/portfolio-ad.mp4" poster="media/portfolio-ad.jpg" controls playsinline preload="none" aria-label="Portfolio ad, 60 seconds"></video></div>
+      <figcaption><b>Portfolio ad, 9:16, 60 s.</b> Press play for sound.</figcaption>
+    </figure>
+    <div>
+      <p class="sc"><span class="hexdot"></span>Start here</p>
+      <h2>My work in one minute</h2>
+      <p class="lede">I made this ad about myself the same way I make ads for my products. <b>Every frame shows my own work</b>: Calybee, Dreamshelf, Seviq, the Cacaodore images and the launch ads.</p>
+      <ol class="beats">
+        <li><span class="sc">Design</span><span>Each frame is an HTML page, 1080×1920, timed to the beat of the music.</span></li>
+        <li><span class="sc">Render</span><span>A script I directed in Claude Code runs headless Chrome frame by frame and pipes the frames into ffmpeg.</span></li>
+        <li><span class="sc">Sound</span><span>Music and sound effects are cut to the picture and mixed to streaming loudness. No voiceover.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="ads">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">01</div>
+      <div>
+        <p class="sc"><span class="hexdot"></span>Ads</p>
+        <h2>The launch creative for Calybee</h2>
+        <p class="lede">Calybee is the booking app I built. <b>I made all of its launch ads myself</b>: the script, the design, the animation and the edit, in every size the feeds need.</p>
+      </div>
+    </div>
+
+    <div class="ad-main">
+      <figure>
+        <div class="frame"><video src="media/calybee-ad.mp4" poster="media/calybee-ad.jpg" controls playsinline preload="none" aria-label="Calybee launch ad"></video></div>
+        <figcaption><b>Launch ad, 16:9.</b> Press play for sound.</figcaption>
+      </figure>
+      <div>
+        <p class="beats-title">How it's built</p>
+        <ol class="beats">
+          <li><span class="sc">Hook</span><span>App icons pile up on screen and the monthly bill climbs with each one.</span></li>
+          <li><span class="sc">Turn</span><span>Everything collapses into one hive.</span></li>
+          <li><span class="sc">Offer</span><span>One app for bookings, payments and the site, at one price.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="ad-row">
+      <figure>
+        <div class="frame r916"><video src="media/calybee-reel.mp4" poster="media/calybee-reel.jpg" controls playsinline preload="none" aria-label="Calybee launch reel"></video></div>
+        <figcaption><b>Reel, 9:16.</b> Real screens from the app, cut to music.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame r45"><img src="media/calybee-post.jpg" alt="Static ad: Still booking clients in your DMs? Send one link instead." width="720" height="900" loading="lazy"></div>
+        <figcaption><b>Static, 4:5.</b> Opens on the problem in the customer's own words, then shows the fix as a booking card.</figcaption>
+      </figure>
+      <figure>
+        <div class="frame r169"><img src="media/calybee-thumb.jpg" alt="Thumbnail: 10+ apps at $111 a month against one hive at $29 a month" width="960" height="540" loading="lazy"></div>
+        <figcaption><b>Comparison thumbnail.</b> Ten-plus apps and $111 a month on one side, one hive at $29 on the other.</figcaption>
+      </figure>
+    </div>
+
+    <p class="made"><span class="hexdot"></span><span>I animate in code with Remotion, which I direct through Claude Code. A new cut, size or hook comes out of the same project, so I can test variations quickly.</span></p>
+  </div>
+</section>
+
+<section class="block alt" id="images">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">02</div>
+      <div>
+        <p class="sc"><span class="hexdot"></span>Product images</p>
+        <h2>Cacaodore, shot without a studio</h2>
+        <p class="lede">Cacaodore is my chocolate gifting brand on Shopify, and it has filled 10+ orders. <b>Every product image on the store is made in ChatGPT Images.</b></p>
+      </div>
+    </div>
+
+    <div class="shots">
+      <figure>
+        <div class="frame"><img src="media/cacaodore-box.jpg" alt="Cacaodore gift box, hero shot" width="1600" height="1348" loading="lazy"></div>
+        <figcaption><span class="shot-label sc"><span class="hexdot"></span>Hero</span></figcaption>
+      </figure>
+      <figure>
+        <div class="frame wide"><img src="media/cacaodore-plates.jpg" alt="Cacaodore bars served on plates, lifestyle shot" width="1536" height="1024" loading="lazy"></div>
+        <figcaption><span class="shot-label sc"><span class="hexdot"></span>Lifestyle</span></figcaption>
+      </figure>
+      <figure>
+        <div class="frame wide"><img src="media/cacaodore-open.jpg" alt="Open Cacaodore box, packshot" width="1264" height="848" loading="lazy"></div>
+        <figcaption><span class="shot-label sc"><span class="hexdot"></span>Packshot</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="split">
+      <div class="note">
+        <p class="box-title" style="color:var(--text)">How I make them</p>
+        <p>I prompt with photos of the real box and bars, then keep editing until <b>the label and the gold leaf hold up at full size</b>. The product has to be the one a customer receives.</p>
+        <p>I'm also a photographer, so I set the light and framing the way I would on a real shoot, and crop each image for the slot it goes in.</p>
+        <p>I ran a second Shopify store for electric candles over Diwali, with the same approach.</p>
+      </div>
+      <div>
+        <p class="box-title">My image checks</p>
+        <ol class="checks">
+          <li><span><b>Light first.</b> Direction and shadows agree, as in a real photograph.</span></li>
+          <li><span><b>Exact product.</b> Label and texture hold up at full size.</span></li>
+          <li><span><b>Made for its slot.</b> Cropped for the page or ad it sits in.</span></li>
+          <li><span><b>Plastic gets redone.</b> If it looks fake up close, I regenerate it.</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="pipeline">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">03</div>
+      <div>
+        <p class="sc"><span class="hexdot"></span>Video pipeline</p>
+        <h2>Script in, finished video out</h2>
+        <p class="lede">Scribble Science is a science explainer channel I run on my own. <b>I built its production pipeline with Claude Code</b>: agents handle each step, and a written playbook keeps every episode consistent.</p>
+      </div>
+    </div>
+
+    <ol class="pipe">
+      <li><div class="hx">1</div><h3>Script</h3><p>I research and write it from official data.</p></li>
+      <li><div class="hx">2</div><h3>Voice</h3><p>Generated in ElevenLabs, at a calm, even level.</p></li>
+      <li><div class="hx">3</div><h3>Sound</h3><p>Music and about 90 sound effects, placed on the lines.</p></li>
+      <li><div class="hx">4</div><h3>Scenes</h3><p>Hand-drawn style with an original mascot, Dot.</p></li>
+      <li><div class="hx">5</div><h3>Render</h3><p>Assembled and rendered with ffmpeg.</p></li>
+      <li><div class="hx">6</div><h3>Check</h3><p>I review each step. When something breaks twice, it becomes a rule in the playbook.</p></li>
+    </ol>
+
+    <a class="yt" href="https://youtu.be/u3QLBzaETKA" target="_blank" rel="noopener">
+      <div class="frame"><img src="media/yt-thumb.jpg" alt="Thumbnail: Ranking Cancers From S Tier to F Tier" width="1280" height="720" loading="lazy"><span class="play" aria-hidden="true"></span></div>
+      <div>
+        <p class="sc" style="color:var(--gold-deep)">Watch on YouTube</p>
+        <h3>Ranking Cancers From S Tier to F Tier</h3>
+        <p>Scripted from official survival data, voiced, scored and animated through the pipeline above.</p>
+        <span class="go">Open the video ↗</span>
+      </div>
+    </a>
+    <div class="strip">
+      <div class="frame"><img src="media/s01_hook.jpg" alt="Frame from the video: the hook" loading="lazy"></div>
+      <div class="frame"><img src="media/s04_F.jpg" alt="Frame from the video: the F tier" loading="lazy"></div>
+      <div class="frame"><img src="media/s10_pattern.jpg" alt="Frame from the video: the pattern" loading="lazy"></div>
+      <div class="frame"><img src="media/s12_hug.jpg" alt="Frame from the video: the ending" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="sites">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">04</div>
+      <div>
+        <p class="sc"><span class="hexdot"></span>Websites</p>
+        <h2>The pages the ads point to</h2>
+        <p class="lede">I design and build the sites for my own products, so the ad, the page and the checkout look like one brand.</p>
+      </div>
+    </div>
+    <div class="sites">
+      <div class="site">
+        <div class="frame"><img src="media/site-calybee.jpg" alt="calybee.com home page" loading="lazy"></div>
+        <h3>Calybee</h3>
+        <p>The marketing site and the booking pages customers build with it.</p>
+        <a class="go" href="https://calybee.com" target="_blank" rel="noopener">calybee.com ↗</a>
+      </div>
+      <div class="site">
+        <div class="frame"><img src="media/site-dreamshelf.jpg" alt="dreamshelf.online home page" loading="lazy"></div>
+        <h3>Dreamshelf</h3>
+        <p>A Chrome extension with payments, and the site that sells it.</p>
+        <a class="go" href="https://dreamshelf.online" target="_blank" rel="noopener">dreamshelf.online ↗</a>
+      </div>
+      <div class="site">
+        <div class="seviq"><div><b>#20</b><span>on Product Hunt</span></div></div>
+        <h3>Seviq AI</h3>
+        <p>An AI audit for online stores, with a report and downloadable fixes.</p>
+        <a class="go" href="https://www.producthunt.com/posts/seviq-ai" target="_blank" rel="noopener">See it on Product Hunt ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="product">
+  <div class="wrap product">
+    <div class="phones">
+      <div class="frame"><img src="media/cb-site.jpg" alt="A coach's site made with Calybee" loading="lazy"></div>
+      <div class="frame"><img src="media/cb-slot.jpg" alt="Picking a time on a Calybee booking page" loading="lazy"></div>
+      <div class="frame"><img src="media/cb-pay.jpg" alt="Paying for a booking on Calybee" loading="lazy"></div>
+    </div>
+    <div>
+      <p class="sc" style="color:var(--gold-deep);display:flex;align-items:center;gap:10px"><span class="hexdot"></span>05 · The product behind it</p>
+      <h2>I build the software too</h2>
+      <p class="lede">Calybee is a full SaaS I built with Claude Code: booking pages, payments, reminders and a site builder with an AI assistant. It's early, at about $200 a year in revenue. The product case studies are on my other page.</p>
+      <a class="go" href="https://calybee.com/mrutyunjay-mishra">See the product work →</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker sc"><span class="hexdot"></span>Contact</p>
+    <h2>Need ads, product images or video made with AI?</h2>
+    <p class="lede">I work remotely from India and I'm open to full-time roles and contracts.</p>
+    <a class="mail" href="mailto:mrutyunjayofficial@gmail.com?subject=AI%20creative%20work">mrutyunjayofficial@gmail.com</a>
+    <div class="links">
+      <a href="https://youtu.be/u3QLBzaETKA" target="_blank" rel="noopener">Scribble Science on YouTube ↗</a>
+      <a href="https://calybee.com" target="_blank" rel="noopener">calybee.com ↗</a>
+      <a href="https://calybee.com/mrutyunjay-mishra">Product portfolio →</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>Mrutyunjaya Mishra · AI ads, product images and video</span><span>Everything on this page is my own work.</span></div></footer>
